@@ -1,0 +1,11 @@
+KPI,Value
+Total Customers,10000.0
+Retained Customers,7963.0
+Exited Customers,2037.0
+Retention Rate (%),79.63
+Churn Rate (%),20.37
+Active Customer Churn Rate (%),14.27
+Inactive Customer Churn Rate (%),26.85
+Positive Balance Customers,6383.0
+Inactive Positive Balance Customers,3105.0
+High-Balance Disengagement Rate (%),48.64

@@ -1,0 +1,25 @@
+
+CUSTOMER CHURN MODEL SUMMARY
+============================
+
+Best Model: Random Forest
+
+Training customers: 8000
+Testing customers: 2000
+
+Performance:
+              Model  Accuracy  Precision  Recall  F1_Score  ROC_AUC
+      Random Forest    0.8190     0.5424  0.7076    0.6141   0.8597
+Logistic Regression    0.7135     0.3872  0.7002    0.4987   0.7772
+
+Target:
+Exited = 1 means customer left.
+Exited = 0 means customer stayed.
+
+Model file:
+models/best_churn_model.joblib
+
+Note:
+Performance is measured on a held-out test set.
+The model predicts patterns in this dataset and
+does not guarantee future customer behaviour.

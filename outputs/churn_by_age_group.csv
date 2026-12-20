@@ -1,0 +1,6 @@
+Age_Group,Customers,Exited_Customers,Retained_Customers,Churn_Rate_Percent
+Under 30,1968,148,1820,7.52
+30-40,4451,538,3913,12.09
+40-50,2320,788,1532,33.97
+50-60,797,448,349,56.21
+Above 60,464,115,349,24.78

@@ -1,0 +1,31 @@
+
+CUSTOMER RETENTION ANALYTICS - EXECUTIVE SUMMARY
+================================================
+
+DATASET
+Total customers: 10,000
+Total columns: 15
+Missing values: 0
+Duplicate rows: 0
+
+RETENTION PERFORMANCE
+Retained customers: 7,963
+Exited customers: 2,037
+Retention rate: 79.63%
+Churn rate: 20.37%
+
+CUSTOMER ENGAGEMENT
+Active customer churn rate: 14.27%
+Inactive customer churn rate: 26.85%
+
+BALANCE AND ENGAGEMENT
+Positive-balance customers: 6,383
+Inactive positive-balance customers: 3,105
+High-balance disengagement rate: 48.64%
+
+IMPORTANT NOTES
+- These findings describe associations, not proven causes.
+- Customer segments should be evaluated using their sample sizes.
+- The Year column should not be used as a predictive feature
+  because the dataset contains only one year.
+- Predictive modelling will be performed separately.
